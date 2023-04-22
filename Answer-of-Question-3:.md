@@ -4,6 +4,7 @@ import React, { useState, useEffect, memo } from "react";
 import PropTypes from "prop-types";
 
 // Single List Item
+
 const WrappedSingleListItem = memo(({ index, isSelected, onClickHandler, text }) => {
   return (
     <li
@@ -16,10 +17,12 @@ const WrappedSingleListItem = memo(({ index, isSelected, onClickHandler, text })
 });
 
 WrappedSingleListItem.propTypes = {
+
   index: PropTypes.number.isRequired,
   isSelected: PropTypes.number.isRequired,
   onClickHandler: PropTypes.func.isRequired,
   text: PropTypes.string.isRequired,
+
 };
 
 // List Component
